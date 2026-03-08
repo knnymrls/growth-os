@@ -1,0 +1,25 @@
+{
+  "name": "growth-os",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "npx convex dev",
+    "mcp": "npx tsx src/server.ts",
+    "push": "npx convex deploy"
+  },
+  "keywords": [],
+  "author": "Kenny Morales",
+  "license": "ISC",
+  "description": "Growth OS — social growth leaderboard via MCP",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "convex": "^1.32.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
